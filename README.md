@@ -1,4 +1,4 @@
-# face-recognition-text-to-speech-converter-for-visulay-imapaired-persons
+# face-recognition-text-to-speech-converter-for-visual-imapaired-persons
 ace Recognition &amp; Text-to-Speech Converter for Visually Impaired Persons using Python
 # Face Recognition & Text-to-Speech Converter
 ## Overview
